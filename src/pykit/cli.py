@@ -8,6 +8,12 @@ import sys
 
 COMMANDS = {
     "codec": ("pykit.commands.codec", "编解码 base64/hex/url"),
+    "unitconv": ("pykit.commands.unitconv", "单位换算"),
+    "datecalc": ("pykit.commands.datecalc", "日期计算"),
+    "hexview": ("pykit.commands.hexview", "十六进制查看"),
+    "wordwrap": ("pykit.commands.wordwrap", "按显示宽度换行"),
+    "passgen": ("pykit.commands.passgen", "密码/口令生成"),
+    "namecase": ("pykit.commands.namecase", "命名风格转换"),
 }
 
 HELP = """pykit — 零依赖 Python 工具箱

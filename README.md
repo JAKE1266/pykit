@@ -9,6 +9,12 @@
 | 子命令 | 来源仓库 | 说明 |
 |---|---|---|
 | `pykit codec` | codec | base64 / hex / url 编解码，宽容输入、格式自动检测 |
+| `pykit unitconv` | unitconv | 单位换算（七类 40+ 单位） |
+| `pykit datecalc` | datecalc | 日期加减 / 差值 / 工作日 / 星期 |
+| `pykit hexview` | hexview | 十六进制查看（文件 / 管道、范围读取） |
+| `pykit wordwrap` | wordwrap | 按显示宽度换行（中文 2 列、组合字符不拆） |
+| `pykit passgen` | passgen | 密码 / 口令短语生成，熵估算 |
+| `pykit namecase` | namecase | 命名风格互转 snake/camel/Pascal/kebab/UPPER |
 
 ## 快速开始
 

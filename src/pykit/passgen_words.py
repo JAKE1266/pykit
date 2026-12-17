@@ -1,0 +1,40 @@
+"""口令短语词表:256 个常见短词,每词恰 8 比特熵。
+
+选取标准:全小写、3-8 个字母、高频易记、拼写无歧义。
+"""
+
+WORDS = [
+    "apple", "anchor", "amber", "arrow", "atlas", "audio", "axiom", "bacon",
+    "badge", "bagel", "baker", "bamboo", "banjo", "basil", "beach", "beacon",
+    "breeze", "bridge", "bright", "bronze", "brush", "bucket", "buffalo", "bugle",
+    "cabin", "cable", "cactus", "camel", "candle", "canyon", "carbon", "cargo",
+    "cedar", "cello", "chair", "chalk", "charm", "cheese", "cherry", "chess",
+    "chill", "chime", "chord", "cider", "cinder", "circus", "citrus", "clamp",
+    "cliff", "cloak", "clock", "cloud", "clover", "coach", "coast", "cobra",
+    "comet", "compass", "copper", "coral", "cosmic", "cotton", "cougar", "crane",
+    "crate", "crater", "crayon", "cream", "crest", "crimson", "crisp", "crown",
+    "crumb", "crystal", "cube", "cumin", "curve", "cymbal", "daisy", "dawn",
+    "delta", "denim", "desert", "diesel", "dime", "dinghy", "dolphin", "domino",
+    "donkey", "dough", "dove", "dragon", "dune", "dusk", "eagle", "earth",
+    "easel", "echo", "eclipse", "eel", "elixir", "ember", "emu", "engine",
+    "envoy", "epic", "eraser", "ether", "fabric", "falcon", "fathom", "feather",
+    "fern", "ferry", "fiber", "fiddle", "fig", "filter", "finch", "fjord",
+    "flame", "flare", "flask", "flint", "float", "flock", "flora", "flour",
+    "flute", "foam", "focus", "forest", "forge", "fossil", "fountain", "fox",
+    "frame", "frost", "fudge", "fungus", "funnel", "fuse", "galaxy", "gallery",
+    "gamma", "garage", "garlic", "gauge", "gavel", "gazebo", "gecko", "gem",
+    "ghost", "giant", "ginger", "glacier", "glider", "globe", "glove", "glue",
+    "goblin", "gold", "gong", "goose", "gorge", "granite", "grape", "grass",
+    "gravity", "grill", "groove", "grove", "guitar", "gully", "gust", "gyro",
+    "hail", "halo", "hammer", "hammock", "harbor", "harp", "hatch", "haven",
+    "hawk", "hazel", "heart", "hedge", "helix", "hello", "helmet", "herb",
+    "heron", "hinge", "hive", "hollow", "honey", "horn", "horse", "hotel",
+    "hound", "hull", "humid", "hunter", "hush", "igloo", "impala", "ink",
+    "iris", "iron", "island", "ivory", "jade", "jaguar", "jasmine", "jelly",
+    "jetty", "jewel", "jigsaw", "jockey", "jolly", "journal", "joy", "jumper",
+    "jungle", "juniper", "kayak", "kelp", "kernel", "kettle", "kiln", "kindle",
+    "king", "kiosk", "kite", "kiwi", "koala", "ladder", "lagoon", "lamp",
+    "lantern", "lark", "lava",
+    "leaf", "ledge", "lemon", "lentil", "lichen", "light", "lilac", "linen",
+    "lion", "llama", "locket", "lotus", "lumber",
+]
