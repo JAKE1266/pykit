@@ -17,6 +17,9 @@ COMMANDS = {
     "jsonfmt": ("pykit.commands.jsonfmt", "JSON 校验与格式化"),
     "envcheck": ("pykit.commands.envcheck", ".env 校验"),
     "checksum": ("pykit.commands.checksum", "校验和清单生成与校验"),
+    "colortool": ("pykit.commands.colortool", "颜色换算与对比度"),
+    "ipcalc": ("pykit.commands.ipcalc", "子网计算"),
+    "csv2md": ("pykit.commands.csv2md", "CSV → Markdown 表格"),
 }
 
 HELP = """pykit — 零依赖 Python 工具箱

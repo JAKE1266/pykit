@@ -18,6 +18,9 @@
 | `pykit jsonfmt` | jsonfmt | JSON 校验与格式化（行列报错、美化/压缩/排序、点路径取值） |
 | `pykit envcheck` | envcheck | `.env` 校验（重复键、命名规范、必填键、环境比对） |
 | `pykit checksum` | checksum | 校验和清单生成与校验（sha256sum 兼容） |
+| `pykit colortool` | colortool | 颜色换算与对比度（hex/rgb/hsl、WCAG） |
+| `pykit ipcalc` | ipcalc | 子网计算（IPv4/IPv6、切分、包含判断） |
+| `pykit csv2md` | csv2md | CSV → Markdown 表格（分隔符嗅探、安全转义） |
 
 ## 快速开始
 
