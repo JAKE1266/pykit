@@ -20,6 +20,9 @@ COMMANDS = {
     "colortool": ("pykit.commands.colortool", "颜色换算与对比度"),
     "ipcalc": ("pykit.commands.ipcalc", "子网计算"),
     "csv2md": ("pykit.commands.csv2md", "CSV → Markdown 表格"),
+    "zhnum": ("pykit.commands.zhnum", "中文数字转换"),
+    "diff-mini": ("pykit.commands.diff-mini", "文本对比(统一/并排/词级)"),
+    "cron-mini": ("pykit.commands.cron-mini", "cron 表达式解析与调度计算"),
 }
 
 HELP = """pykit — 零依赖 Python 工具箱

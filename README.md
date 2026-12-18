@@ -21,6 +21,9 @@
 | `pykit colortool` | colortool | 颜色换算与对比度（hex/rgb/hsl、WCAG） |
 | `pykit ipcalc` | ipcalc | 子网计算（IPv4/IPv6、切分、包含判断） |
 | `pykit csv2md` | csv2md | CSV → Markdown 表格（分隔符嗅探、安全转义） |
+| `pykit zhnum` | zhnum | 中文数字转换（数字↔中文、大写、金额） |
+| `pykit diff-mini` | diff-mini | 文本对比（统一/并排/词级标注） |
+| `pykit cron-mini` | cron-mini | cron 表达式解析与调度计算 |
 
 ## 快速开始
 
