@@ -24,6 +24,8 @@
 | `pykit zhnum` | zhnum | 中文数字转换（数字↔中文、大写、金额） |
 | `pykit diff-mini` | diff-mini | 文本对比（统一/并排/词级标注） |
 | `pykit cron-mini` | cron-mini | cron 表达式解析与调度计算 |
+| `pykit toml-checker` | toml-checker | TOML 校验与结构摘要（schema 校验、点路径取值） |
+| `pykit wordfreq` | wordfreq | 中英混排词频统计（中文单字+双字组合） |
 
 ## 快速开始
 
