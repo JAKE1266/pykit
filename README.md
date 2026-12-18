@@ -15,6 +15,9 @@
 | `pykit wordwrap` | wordwrap | 按显示宽度换行（中文 2 列、组合字符不拆） |
 | `pykit passgen` | passgen | 密码 / 口令短语生成，熵估算 |
 | `pykit namecase` | namecase | 命名风格互转 snake/camel/Pascal/kebab/UPPER |
+| `pykit jsonfmt` | jsonfmt | JSON 校验与格式化（行列报错、美化/压缩/排序、点路径取值） |
+| `pykit envcheck` | envcheck | `.env` 校验（重复键、命名规范、必填键、环境比对） |
+| `pykit checksum` | checksum | 校验和清单生成与校验（sha256sum 兼容） |
 
 ## 快速开始
 

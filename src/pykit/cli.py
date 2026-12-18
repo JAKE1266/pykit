@@ -14,6 +14,9 @@ COMMANDS = {
     "wordwrap": ("pykit.commands.wordwrap", "按显示宽度换行"),
     "passgen": ("pykit.commands.passgen", "密码/口令生成"),
     "namecase": ("pykit.commands.namecase", "命名风格转换"),
+    "jsonfmt": ("pykit.commands.jsonfmt", "JSON 校验与格式化"),
+    "envcheck": ("pykit.commands.envcheck", ".env 校验"),
+    "checksum": ("pykit.commands.checksum", "校验和清单生成与校验"),
 }
 
 HELP = """pykit — 零依赖 Python 工具箱
