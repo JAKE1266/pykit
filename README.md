@@ -1,6 +1,8 @@
 # pykit
 
 > 零依赖 Python 工具箱 —— 一个入口，多个子命令。
+>
+> 全部项目索引（可按主题筛选、搜索）：<https://jake1266.github.io/portfolio-site/>
 
 把原本分散的独立小工具归并成一个包：`pykit <子命令>`。
 
