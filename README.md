@@ -4,6 +4,17 @@
 >
 > 全部项目索引（可按主题筛选、搜索）：<https://jake1266.github.io/portfolio-site/>
 
+> **English quick start** — Zero-dependency Python (3.9+) toolbox with 18 subcommands in one package:
+> `pykit <command>` — `codec` (base64/hex/url), `unitconv` (units), `datecalc` (date math), `hexview`, `wordwrap` (CJK-aware width), `passgen` (passwords + entropy), `namecase` (snake/camel/kebab), `jsonfmt` (JSON format/get), `envcheck`, `checksum` (sha256), `colortool` (hex/rgb/hsl + WCAG), `ipcalc` (subnet calc), `csv2md`, `zhnum` (Chinese numerals), `diff-mini`, `cron-mini`, `toml-checker`, `wordfreq`.
+>
+> ```bash
+> pip install git+https://github.com/JAKE1266/pykit.git
+> pykit codec b64 encode hello       # aGVsbG8=
+> pykit unitconv 100 cm m            # 100 cm = 1 m
+> ```
+>
+> Pure standard library, 345 tests, MIT license. Full project index: https://jake1266.github.io/portfolio-site/
+
 把原本分散的独立小工具归并成一个包：`pykit <子命令>`。
 
 ## 子命令
